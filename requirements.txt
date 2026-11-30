@@ -1,0 +1,1 @@
+﻿# Proyecto HSEQ - Utiliza exclusivamente la biblioteca estandar de Python 3.10+ (sqlite3, os, random, string, datetime).
