@@ -1,0 +1,56 @@
+
+===========================================================================
+NUEVA SESIÓN DE AUDITORÍA HSEQ - INICIO: 2026-11-25 11:21:15
+===========================================================================
+
+===========================================================================
+NUEVA SESIÓN DE AUDITORÍA HSEQ - INICIO: 2026-11-25 11:28:13
+===========================================================================
+[2026-11-25 11:30:41] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 11:32:01] [Zona 3 - Cocina y Esterilización] ESTADO: CRÍTICO | DIAGNÓSTICO: PELIGRO DE EXPLOSIÓN/INTOXICACIÓN: Gas Metano (CH4) en 1250.0 ppm (>= 1000.0 ppm). | SOBREPRESIÓN DE VAPOR: 4.1 bar (> 3.5 bar). | SALIDAS: [Suministro_Termico=OFF, Extractores_Gases=ON, Purga_Vapor=ON, Alarma_Evacuacion=ON]
+
+===========================================================================
+NUEVA SESIÓN DE AUDITORÍA HSEQ - INICIO: 2026-11-25 12:27:57
+===========================================================================
+[2026-11-25 12:35:04] [CONTROL DE ACCESO] ACCESO DENEGADO: Contraseña incorrecta para Zona 3 - Cocina y Esterilización.
+[2026-11-25 12:36:05] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 1 - Banda Transportadora (Recepción)] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:37:47] [Zona 1 - Banda Transportadora] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO DE ATRAPAMIENTO: Operario a 25.0 cm (< 40.0 cm). | SALIDAS: [Motor_Banda=OFF, Paro_Emergencia=ON, Alerta_Auditiva=OFF]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 1 - Banda Transportadora (Recepción)] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 1 - Banda Transportadora] ESTADO: NORMAL | DIAGNÓSTICO: Parámetros seguros en Banda Transportadora. | SALIDAS: [Motor_Banda=ON, Paro_Emergencia=OFF, Alerta_Auditiva=OFF]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 1 - Banda Transportadora (Recepción)] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 1 - Banda Transportadora] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO DE ATRAPAMIENTO: Operario a 25.0 cm (< 40.0 cm). | RIESGO AUDITIVO: Ruido en 91.0 dB (> 85.0 dB). Exigir doble protección. | SALIDAS: [Motor_Banda=OFF, Paro_Emergencia=ON, Alerta_Auditiva=ON]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 2 - Extracción y Prensado] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 2 - Extracción y Prensado] ESTADO: NORMAL | DIAGNÓSTICO: Prensado operando dentro de límites seguros. | SALIDAS: [Prensa_Hidraulica=ON, Valvula_Alivio=OFF, Bloqueo_Mecanico=OFF]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 2 - Extracción y Prensado] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 2 - Extracción y Prensado] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO MECÁNICO: Guarda de seguridad abierta. Prensa bloqueada. | SOBREPRESIÓN HIDRÁULICA: 195.0 bar (> 180.0 bar). | SALIDAS: [Prensa_Hidraulica=OFF, Valvula_Alivio=ON, Bloqueo_Mecanico=ON]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 3 - Cocina y Esterilización] ESTADO: NORMAL | DIAGNÓSTICO: Tablero de cocina, vapor y atmósfera de metano seguros. | SALIDAS: [Suministro_Termico=ON, Extractores_Gases=OFF, Purga_Vapor=OFF, Alarma_Evacuacion=OFF]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 3 - Cocina y Esterilización] ESTADO: CRÍTICO | DIAGNÓSTICO: PELIGRO DE EXPLOSIÓN/INTOXICACIÓN: Gas Metano (CH4) en 1250.0 ppm (>= 1000.0 ppm). | RIESGO TÉRMICO EN TABLERO: Temperatura en 112.0 °C (> 105.0 °C). | SOBREPRESIÓN DE VAPOR: 4.1 bar (> 3.5 bar). | SALIDAS: [Suministro_Termico=OFF, Extractores_Gases=ON, Purga_Vapor=ON, Alarma_Evacuacion=ON]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 4 - Almacenamiento de Aceite Crudo] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 4 - Almacenamiento de Aceite] ESTADO: NORMAL | DIAGNÓSTICO: Tanques de almacenamiento en nivel y temperatura óptimos. | SALIDAS: [Valvula_Entrada_Aceite=ABIERTA, Serpentin_Termico=MANTENIMIENTO, Alerta_Derrame_Caida=OFF]
+[2026-11-25 12:39:55] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 4 - Almacenamiento de Aceite Crudo] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-25 12:39:55] [Zona 4 - Almacenamiento de Aceite] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO DE REBOSE: Nivel del tanque al 94.0% (> 90.0%). | TEMPERATURA ALTA EN TANQUE: 59.0 °C (> 55.0 °C). | RIESGO DE CAÍDA AL MISMO NIVEL: Piso húmedo/derrame detectado en área de tanques. | SALIDAS: [Valvula_Entrada_Aceite=CERRADA, Serpentin_Termico=ENFRIAMIENTO_ON, Alerta_Derrame_Caida=ON]
+
+===========================================================================
+NUEVA SESIÓN DE AUDITORÍA HSEQ - INICIO: 2026-11-29 20:14:11
+===========================================================================
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 1 - Banda Transportadora (Recepción)] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 1 - Banda Transportadora] ESTADO: NORMAL | DIAGNÓSTICO: Parámetros seguros en Banda Transportadora. | SALIDAS: [Motor_Banda=ON, Paro_Emergencia=OFF, Alerta_Auditiva=OFF]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 1 - Banda Transportadora (Recepción)] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 1 - Banda Transportadora] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO DE ATRAPAMIENTO: Operario a 25.0 cm (< 40.0 cm). | RIESGO AUDITIVO: Ruido en 91.0 dB (> 85.0 dB). Exigir doble protección. | SALIDAS: [Motor_Banda=OFF, Paro_Emergencia=ON, Alerta_Auditiva=ON]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 2 - Extracción y Prensado] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 2 - Extracción y Prensado] ESTADO: NORMAL | DIAGNÓSTICO: Prensado operando dentro de límites seguros. | SALIDAS: [Prensa_Hidraulica=ON, Valvula_Alivio=OFF, Bloqueo_Mecanico=OFF]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 2 - Extracción y Prensado] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 2 - Extracción y Prensado] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO MECÁNICO: Guarda de seguridad abierta. Prensa bloqueada. | SOBREPRESIÓN HIDRÁULICA: 195.0 bar (> 180.0 bar). | SALIDAS: [Prensa_Hidraulica=OFF, Valvula_Alivio=ON, Bloqueo_Mecanico=ON]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 3 - Cocina y Esterilización] ESTADO: NORMAL | DIAGNÓSTICO: Tablero de cocina, vapor y atmósfera de metano seguros. | SALIDAS: [Suministro_Termico=ON, Extractores_Gases=OFF, Purga_Vapor=OFF, Alarma_Evacuacion=OFF]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 3 - Cocina y Esterilización] ESTADO: CRÍTICO | DIAGNÓSTICO: PELIGRO DE EXPLOSIÓN/INTOXICACIÓN: Gas Metano (CH4) en 1250.0 ppm (>= 1000.0 ppm). | RIESGO TÉRMICO EN TABLERO: Temperatura en 112.0 °C (> 105.0 °C). | SOBREPRESIÓN DE VAPOR: 4.1 bar (> 3.5 bar). | SALIDAS: [Suministro_Termico=OFF, Extractores_Gases=ON, Purga_Vapor=ON, Alarma_Evacuacion=ON]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 4 - Almacenamiento de Aceite Crudo] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 4 - Almacenamiento de Aceite] ESTADO: NORMAL | DIAGNÓSTICO: Tanques de almacenamiento en nivel y temperatura óptimos. | SALIDAS: [Valvula_Entrada_Aceite=ABIERTA, Serpentin_Termico=MANTENIMIENTO, Alerta_Derrame_Caida=OFF]
+[2026-11-29 20:15:29] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 4 - Almacenamiento de Aceite Crudo] | Semáforo EPP: VERDE | Operario: Carlos Mendoza (Operario) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:15:29] [Zona 4 - Almacenamiento de Aceite] ESTADO: CRÍTICO | DIAGNÓSTICO: RIESGO DE REBOSE: Nivel del tanque al 94.0% (> 90.0%). | TEMPERATURA ALTA EN TANQUE: 59.0 °C (> 55.0 °C). | RIESGO DE CAÍDA AL MISMO NIVEL: Piso húmedo/derrame detectado en área de tanques. | SALIDAS: [Valvula_Entrada_Aceite=CERRADA, Serpentin_Termico=ENFRIAMIENTO_ON, Alerta_Derrame_Caida=ON]
+[2026-11-29 20:16:48] [CONTROL DE ACCESO] ACCESO DENEGADO: Contraseña incorrecta para Zona 2 - Extracción y Prensado.
+[2026-11-29 20:17:57] [CONTROL DE ACCESO] ACCESO CONCEDIDO [Zona 3 - Cocina y Esterilización] | Semáforo EPP: VERDE | Operario: Laura Quiñones (Operaria) | Supervisión: Nery Angulo (Inspector HSEQ)
+[2026-11-29 20:19:09] [Zona 3 - Cocina y Esterilización] ESTADO: NORMAL | DIAGNÓSTICO: Tablero de cocina, vapor y atmósfera de metano seguros. | SALIDAS: [Suministro_Termico=ON, Extractores_Gases=OFF, Purga_Vapor=OFF, Alarma_Evacuacion=OFF]
